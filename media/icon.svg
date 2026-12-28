@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Tress placeholder icon (original): a die showing three on green felt with a wood rim. Replaced in phase 5. -->
+  <defs>
+    <radialGradient id="felt" cx="50%" cy="42%" r="65%">
+      <stop offset="0" stop-color="#1b8048"/>
+      <stop offset=".55" stop-color="#13663a"/>
+      <stop offset="1" stop-color="#0b4426"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="#5b3a1f"/>
+  <rect x="28" y="28" width="456" height="456" rx="70" fill="url(#felt)"/>
+  <g transform="rotate(-12 256 256)">
+    <rect x="136" y="136" width="240" height="240" rx="44" fill="#fbf8f1"/>
+    <rect x="136" y="346" width="240" height="30" rx="15" fill="#000" opacity=".08"/>
+    <circle cx="196" cy="196" r="26" fill="#1b1b1b"/>
+    <circle cx="256" cy="256" r="26" fill="#1b1b1b"/>
+    <circle cx="316" cy="316" r="26" fill="#1b1b1b"/>
+  </g>
+  <circle cx="392" cy="120" r="46" fill="#e0bd62"/>
+  <text x="392" y="138" font-family="Arial, sans-serif" font-size="56" font-weight="700" text-anchor="middle" fill="#1d1606">0</text>
+</svg>

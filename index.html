@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tress — Five dice. One table.</title>
+<meta name="description" content="Tress is a dice game for your phone. Five dice, up to five rolls, lowest score wins, and threes count zero. Apply to be a tester.">
+<link rel="canonical" href="https://tress.scalablestudio.online/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tress — Five dice. One table.">
+<meta property="og:description" content="Tress is a dice game for your phone. Five dice, up to five rolls, lowest score wins, and threes count zero. Apply to be a tester.">
+<meta property="og:url" content="https://tress.scalablestudio.online/">
+<meta property="og:image" content="https://tress.scalablestudio.online/media/feature.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#07291a">
+<link rel="icon" href="media/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="media/icon-192.png">
+<link rel="preload" href="media/cormorant-garamond-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <h1><img class="wordmark" src="media/wordmark.svg" alt="Tress" width="560" height="160"></h1>
+      <p class="tagline">Five dice. One table.</p>
+      <p class="lede">Shake the cup, throw five dice and keep the ones you like. The lowest score at the table wins the pot. Threes count zero.</p>
+      <p class="status">Coming soon. Testing by invitation.</p>
+      <a class="btn" href="#testers">Apply to be a tester</a>
+    </div>
+    <div class="hero-video">
+      <video id="promo" controls muted playsinline loop preload="metadata" poster="media/poster.jpg"
+        data-landscape="media/tress-promo-landscape.mp4" data-portrait="media/tress-promo-portrait.mp4" data-portrait-poster="media/poster-portrait.jpg">
+        <source src="media/tress-promo-landscape.mp4" type="video/mp4">
+      </video>
+      <p class="hint">Sound is off; tap the speaker to hear it.</p>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="rules wrap" aria-labelledby="how">
+    <h2 id="how">How it plays</h2>
+    <ol class="cards">
+      <li><span class="num">1</span><h3>Shake and throw</h3><p>Five dice, up to five rolls a turn. Keep at least one die each roll.</p></li>
+      <li><span class="num">2</span><h3>Threes count zero</h3><p>Every other face counts its pips. A three is worth nothing, which is the best you can do.</p></li>
+      <li><span class="num">3</span><h3>Lowest score wins</h3><p>Everyone at the table takes a turn. The lowest total takes the pot. A tie goes to a tie-break roll.</p></li>
+    </ol>
+    <p class="note">Tress is an arcade game played with tokens and gems. Gems are for play only and are never paid out.</p>
+  </section>
+
+  <section class="shots" aria-labelledby="look">
+    <div class="wrap">
+      <h2 id="look">At the table</h2>
+      <ul class="shot-list">
+        <li><figure><img src="media/shot-1.jpg" alt="The lobby: pick a table" width="540" height="960" loading="lazy"><figcaption>The lobby: pick a table</figcaption></figure></li>
+        <li><figure><img src="media/shot-2.jpg" alt="Throwing five dice" width="540" height="960" loading="lazy"><figcaption>Throwing five dice</figcaption></figure></li>
+        <li><figure><img src="media/shot-3.jpg" alt="Dice landed: choose what to keep" width="540" height="960" loading="lazy"><figcaption>Dice landed: choose what to keep</figcaption></figure></li>
+        <li><figure><img src="media/shot-4.jpg" alt="The lowest score takes the pot" width="540" height="960" loading="lazy"><figcaption>The lowest score takes the pot</figcaption></figure></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="testers wrap" id="testers" aria-labelledby="apply">
+    <div class="form-card">
+      <h2 id="apply">Become a tester</h2>
+      <p>We invite testers in small groups when a new build is ready. Leave your details and we will write when there is a place for you.</p>
+      <ul class="needs">
+        <li>You must be 21 or older.</li>
+        <li>Use an up-to-date Gmail address (ending in @gmail.com). Invitations go to that Google account.</li>
+      </ul>
+      <form id="tester-form" action="https://forms.scalablestudio.ai/api/tester" method="POST" novalidate data-domain="gmail.com" data-min-age="21">
+        <div class="field">
+          <label for="f-name">Your name</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" maxlength="120" required>
+        </div>
+        <div class="field">
+          <label for="f-email">Gmail address</label>
+          <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="200" placeholder="yourname@gmail.com" required>
+        </div>
+        <fieldset class="field">
+          <legend>Phone you would test on</legend>
+          <div class="choices">
+            <label><input type="radio" name="device" value="Android" required> Android</label>
+            <label><input type="radio" name="device" value="iPhone"> iPhone</label>
+            <label><input type="radio" name="device" value="Both"> Both</label>
+          </div>
+        </fieldset>
+        <div class="field">
+          <label for="f-note">Anything we should know? <span class="opt">(optional)</span></label>
+          <textarea id="f-note" name="note" rows="3" maxlength="1000"></textarea>
+        </div>
+        <div class="check">
+          <input id="f-age" name="age" type="checkbox" required>
+          <label for="f-age">I am 21 or older.</label>
+        </div>
+        <div class="check">
+          <input id="f-consent" name="consent" type="checkbox" required>
+          <label for="f-consent">Keep my name, Gmail address and answers for tester invitations. They are kept for no longer than 24 months, then deleted. I can ask for them to be deleted sooner by writing to <a href="mailto:support@legacystudios.us">support@legacystudios.us</a>.</label>
+        </div>
+        <div class="trap" aria-hidden="true"><label for="f-website">Leave this empty</label><input id="f-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+        <p class="error" id="form-error" role="alert" hidden></p>
+        <button class="btn" type="submit">Send my application</button>
+      </form>
+      <div class="thanks" id="form-thanks" hidden tabindex="-1">
+        <h3>Thank you</h3>
+        <p>Your application arrived. We will write to your Gmail address when there is a place for you. Applying does not guarantee a place.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p><strong>Tress</strong> · Five dice. One table.</p>
+    <p>Applications go to the Tress team at <a href="mailto:support@legacystudios.us">support@legacystudios.us</a> and are used only to invite testers. We do not sell or share them.</p>
+  </div>
+</footer>
+<script src="app.js" defer></script>
+</body>
+</html>
